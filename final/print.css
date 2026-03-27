@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+body {font-family: Verdana, Arial, sans-serif;
+      background-color: #66CCFF;
+      background-repeat: no-repeat; }
+#wrapper {  background-color: #F0FFFF; 
+            color: #4682B4; }
+h1, h2 { color: #87CEFA; }
+header { padding-top: 1px; }
+h1 { text-align: center;
+     font-size: 3em;
+     padding-bottom: 1em; }
+nav { display: none; }
+nav ul { padding-left: 0;
+         display: flex; 
+	   flex-direction: row; 
+	   flex-wrap: wrap; 
+	   justify-content: space-around; }	  
+nav ul { list-style-type: none; }
+nav li { width: 20%;
+	   min-width: 6em;
+	   font-size: 1.1em;
+	   text-align: center;
+	   background-color: #87CEFA; 
+	   margin: .5em;
+	   padding: .5em; }
+nav a { text-decoration: none;
+	  transition: color 2s ease-out; }
+nav a:link { color: #E6E6FA; }
+nav a:visited { color: #E0FFFF; }
+nav a:hover { color: #4B0082; }
+aside { display: none; padding: 1em; }
+main { padding: 0 1em 1em; }
+footer { text-align: center;
+	   font-style: italic;
+	   padding: 1em;
+	   font-size: .6em; }
+img { max-width: 100%; height: auto; }
+.midway { font-weight: bold;
+	    color: #B22222; }
+table { border: 2px solid #87CEFA;
+	  border-collapse: collapse; }
+td, th { padding: 0.5em;
+	   border: 2px solid #87CEFA; }
+td { text-align: center; }
+.text { text-align: left; }
+.playoff { color: #1E90FF; }
+tr:nth-of-type(odd) { background-color:#F5FAFC; }
+@media (min-width: 38em) {
+        #wrapper { display: grid;
+                   grid-template-columns: 70% 30%;
+		       grid-template-rows: auto; }
+	     aside { display: block; }
+         header  { grid-row: 1 / 2; grid-column: 1 / 3; }
+         nav     { grid-row: 2 / 3; grid-column: 1 / 3; }
+         main    { grid-row: 3 / 4; grid-column: 1 / 2; }
+         aside   { grid-row: 3 / 4; grid-column: 2 / 3; }
+         footer  { grid-row: 4 / 5; grid-column: 1 / 3; }
+}
+@media (min-width: 65em) {
+          body   { margin: 0; padding: 0; } 
+	    nav ul { display: flex; 
+	             flex-direction: column; 
+	             flex-wrap: nowrap; }
+          #wrapper { display: grid;
+		    	   width: 80%;
+			   margin: auto;
+            	   grid-template-columns: 15% 1fr 30%;
+		    	   grid-template-rows: auto; }
+		 aside { display: block; }
+          header   { grid-row: 1 / 2; grid-column: 1 / 4; }
+          nav      { grid-row: 2 / 3; grid-column: 1 / 2; }
+          main     { grid-row: 2 / 3; grid-column: 2 / 3; }
+          aside    { grid-row: 2 / 3; grid-column: 3 / 4; }
+          footer   { grid-row: 3 / 4; grid-column: 1 / 4; }
+}
